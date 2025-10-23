@@ -1,0 +1,1174 @@
+@font-face {
+  font-family: clash grotask;
+  src: url(./fonts/download.woff);
+}
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  background-color: #0a0a0b;
+}
+
+section {
+  max-width: 1940px;
+}
+
+nav {
+  max-width: 1940px;
+}
+
+main {
+  width: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+main nav {
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 1rem;
+  width: 100%;
+  background-color: transparent;
+  position: absolute;
+  z-index: 50;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+main nav ul {
+  text-transform: capitalize;
+  list-style-type: none;
+  display: none;
+}
+main nav .discord-explore-ctr .discord-btn {
+  text-decoration: none;
+  display: none;
+}
+main nav .discord-explore-ctr .nav-explore-btn {
+  text-decoration: none;
+  display: none;
+}
+main section.hero {
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: 8rem;
+}
+main section.hero .hero-react-planet-ctr {
+  display: none;
+  width: 100%;
+}
+main section.hero .hero-planets-ctr {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+}
+main section.hero .hero-planets-ctr > span {
+  max-width: 100%;
+  overflow: hidden;
+  width: initial;
+  height: initial;
+  position: relative;
+  display: inline-block;
+}
+main section.hero .hero-planets-ctr > span > span {
+  width: initial;
+  height: initial;
+  max-width: 100%;
+  display: inline-block;
+}
+main section.hero .hero-planets-ctr > span > span .inv-2-hero {
+  max-width: 100%;
+  width: initial;
+  height: initial;
+}
+main section.hero .hero-planets-ctr > span .hero-planets {
+  min-width: 100%;
+  min-height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.hero .hero-text-ctr {
+  width: 100%;
+  position: relative;
+  margin: 0 auto;
+  padding: 0rem 1rem 12rem;
+}
+main section.hero .hero-text-ctr .hero-text {
+  position: relative;
+  z-index: 20;
+  text-align: center;
+  padding: 0 2rem;
+}
+main section.hero .hero-text-ctr .hero-text .hero-logo {
+  width: 6rem;
+  height: 6rem;
+  margin: 0 auto;
+}
+main section.hero .hero-text-ctr .hero-text h1 {
+  margin-top: 2rem;
+  font-size: 2.5rem;
+  font-family: clash grotask;
+  font-weight: 600;
+  color: #0e0f10;
+}
+main section.hero .hero-text-ctr .hero-text p {
+  font-size: 1.25rem;
+  margin: 1.25rem auto 3rem auto;
+  text-align: center;
+  color: rgb(45.9, 45.9, 45.9);
+  max-width: 550px;
+  margin-inline: auto;
+}
+main section.hero .hero-text-ctr .hero-text .explore-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 50rem;
+  border: none;
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: white;
+  text-align: center;
+  background-color: #09090a;
+  align-items: center;
+  display: inline-flex;
+}
+main section.web-3 {
+  width: 100%;
+  background-color: #09090a;
+}
+main section.web-3 .web-3-ctr {
+  position: relative;
+  margin: 0 auto;
+  padding: 8rem 1rem 0 1rem;
+}
+main section.web-3 .web-3-ctr .half-planet-img-ctr {
+  position: absolute;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+  left: 0;
+}
+main section.web-3 .web-3-ctr .half-planet-img-ctr > span {
+  display: inline-block;
+  overflow: hidden;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+  position: relative;
+}
+main section.web-3 .web-3-ctr .half-planet-img-ctr > span > span {
+  width: initial;
+  height: initial;
+  max-width: 100%;
+}
+main section.web-3 .web-3-ctr .half-planet-img-ctr > span > span .inv-half-planet {
+  max-width: 100%;
+  width: initial;
+  height: initial;
+}
+main section.web-3 .web-3-ctr .half-planet-img-ctr > span .half-planet {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  min-width: 100%;
+  min-height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  width: 0;
+  height: 0;
+  margin: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.web-3 .web-3-text {
+  position: relative;
+  text-align: center;
+  width: 100%;
+  z-index: 10;
+  margin-top: 9rem;
+}
+main section.web-3 .web-3-text > span {
+  padding: 0.25rem 0.75rem;
+  border: 1px solid white;
+  border-radius: 50rem;
+}
+main section.web-3 .web-3-text h2 {
+  font-size: 2.25rem;
+  margin-top: 0.75rem;
+}
+main section.web-3 .web-3-text p {
+  font-size: 1.125rem;
+  color: #7b7d82;
+  margin: 1.25rem auto 0 auto;
+}
+main section.web-3 .web-3-img-ctr {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.web-3 .web-3-img-ctr .web-3-1-ctr {
+  position: absolute;
+  margin: auto 0;
+  z-index: 10;
+}
+main section.web-3 .web-3-img-ctr .web-3-1-ctr > span {
+  display: inline-block;
+  overflow: hidden;
+  position: relative;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+}
+main section.web-3 .web-3-img-ctr .web-3-1-ctr > span > span {
+  display: block;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+}
+main section.web-3 .web-3-img-ctr .web-3-1-ctr > span > span .inv-web-3-1-img {
+  display: block;
+  max-width: 100%;
+  width: initial;
+  height: initial;
+}
+main section.web-3 .web-3-img-ctr .web-3-1-ctr > span .web-3-1-img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  bottom: 0;
+  display: block;
+  min-height: 100%;
+  min-width: 100%;
+  max-height: 100%;
+  max-width: 100%;
+}
+main section.web-3 .web-3-img-ctr .web-3-2-ctr {
+  position: relative;
+  z-index: 0;
+}
+main section.web-3 .web-3-img-ctr .web-3-2-ctr > span {
+  display: inline-block;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+  position: relative;
+}
+main section.web-3 .web-3-img-ctr .web-3-2-ctr > span > span {
+  display: block;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+}
+main section.web-3 .web-3-img-ctr .web-3-2-ctr > span > span .inv-web-3-2-img {
+  display: block;
+  max-width: 100%;
+  width: initial;
+  height: initial;
+}
+main section.web-3 .web-3-img-ctr .web-3-2-ctr > span .web-3-2-img {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+}
+main section.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 4rem 1rem;
+}
+main section.feature .feature-ctr-1 {
+  width: 100%;
+  position: relative;
+}
+main section.feature .feature-ctr-1 .feature-1-img-ctr-1 {
+  position: absolute;
+  transform: translate(-25%, 25%) scale(-1);
+  left: 100%;
+  display: none;
+  z-index: -1;
+  height: 67.5rem;
+  width: 67.5rem;
+}
+main section.feature .feature-ctr-1 .feature-1-img-ctr-1 > img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  width: 100%;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text span {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: #7b7d82;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text h3 {
+  margin-top: 0.75rem;
+  font-weight: 900;
+  font-family: clash grotask;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text > p {
+  font-size: 1.125rem;
+  color: #7b7d82;
+  margin-top: 0.75rem;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 1fr 1fr 0.5fr;
+  grid-template-areas: "box1 box2" "box3 box4" "box5 empty";
+  gap: 2rem;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box1 {
+  grid-area: box1;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box1 dt {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box1 dd {
+  margin-top: 0.5rem;
+  color: #7b7d82;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box2 {
+  grid-area: box2;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box2 dt {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box2 dd {
+  margin-top: 0.5rem;
+  color: #7b7d82;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box3 {
+  grid-area: box3;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box3 dt {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box3 dd {
+  margin-top: 0.5rem;
+  color: #7b7d82;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box4 {
+  grid-area: box4;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box4 dt {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box4 dd {
+  margin-top: 0.5rem;
+  color: #7b7d82;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box5 {
+  grid-area: box5;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text .feature-grid .box5 > p {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-planet-img-1 {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.feature .feature-ctr-2 {
+  width: 100%;
+  position: relative;
+  margin-top: 3rem;
+}
+main section.feature .feature-ctr-2 .feature-2-img-ctr-2 {
+  position: absolute;
+  transform: translate(25%, 25%);
+  right: 100%;
+  display: none;
+  z-index: -1;
+  height: 67.5rem;
+  width: 67.5rem;
+  display: inline-block;
+}
+main section.feature .feature-ctr-2 .feature-2-img-ctr-2 > img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  width: 100%;
+}
+main section.feature .feature-ctr-2 .feature-2-profile {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text {
+  width: 100%;
+}
+main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text span {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: #7b7d82;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text h3 {
+  margin-top: 0.75rem;
+  font-weight: 900;
+  font-family: clash grotask;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text > p {
+  font-size: 1.125rem;
+  color: #7b7d82;
+  margin-top: 0.75rem;
+}
+main section.feature .feature-ctr-2 .feature-2-profile img {
+  margin-top: 3rem;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.feature .feature-ctr-2 .feature-2-social {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text {
+  width: 100%;
+}
+main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text span {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: #7b7d82;
+  font-weight: 600;
+}
+main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text h3 {
+  margin-top: 0.75rem;
+  font-weight: 900;
+  font-family: clash grotask;
+  font-size: 1.5rem;
+  text-transform: capitalize;
+}
+main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text > p {
+  font-size: 1.125rem;
+  color: #7b7d82;
+  margin-top: 0.75rem;
+}
+main section.feature .feature-ctr-2 .feature-2-social img {
+  margin-top: 3rem;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.light {
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  padding: 4rem 1rem 5rem 1rem;
+  background-color: transparent;
+}
+main section.light .light-ctr {
+  margin: 0 auto;
+}
+main section.light .light-ctr span {
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  color: #7b7d82;
+  font-weight: 600;
+}
+main section.light .light-ctr h2 {
+  text-transform: capitalize;
+  text-align: left;
+  margin-bottom: 4rem;
+  margin-top: 0.75rem;
+  font-family: clash grotask;
+  font-size: 1.875rem;
+}
+main section.light .light-ctr .light-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "g1" "g2" "g3" "g4";
+  gap: 1rem;
+  background-color: transparent;
+  justify-items: stretch;
+  align-items: stretch;
+}
+main section.light .light-ctr .light-grid .g-1 {
+  grid-area: g1;
+  padding: 1rem;
+  border: 1px solid #333333;
+  border-radius: 1.25rem;
+  background-color: rgba(14, 15, 16, 0.9);
+  width: 100%;
+}
+main section.light .light-ctr .light-grid .g-1 span {
+  font-size: 0.875rem;
+  color: #7b7d82;
+}
+main section.light .light-ctr .light-grid .g-1 h3 {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+main section.light .light-ctr .light-grid .g-1 > img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  width: 100%;
+}
+main section.light .light-ctr .light-grid .g-2 {
+  grid-area: g2;
+  padding: 1rem;
+  border: 1px solid #333333;
+  border-radius: 1.25rem;
+  background-color: rgba(14, 15, 16, 0.9);
+  width: 100%;
+}
+main section.light .light-ctr .light-grid .g-2 span {
+  font-size: 0.875rem;
+  color: #7b7d82;
+}
+main section.light .light-ctr .light-grid .g-2 h3 {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+main section.light .light-ctr .light-grid .g-2 > img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  width: 100%;
+}
+main section.light .light-ctr .light-grid .g-3 {
+  grid-area: g3;
+  padding: 1rem;
+  border: 1px solid #333333;
+  border-radius: 1.25rem;
+  background-color: rgba(14, 15, 16, 0.9);
+  width: 100%;
+  align-self: start;
+  height: auto;
+}
+main section.light .light-ctr .light-grid .g-3 span {
+  font-size: 0.875rem;
+  color: #7b7d82;
+}
+main section.light .light-ctr .light-grid .g-3 h3 {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+main section.light .light-ctr .light-grid .g-4 {
+  grid-area: g4;
+  padding: 1rem;
+  border: 1px solid #333333;
+  border-radius: 1.25rem;
+  background-color: rgba(14, 15, 16, 0.9);
+  width: 100%;
+  align-self: start;
+  height: auto;
+}
+main section.light .light-ctr .light-grid .g-4 span {
+  font-size: 0.875rem;
+  color: #7b7d82;
+}
+main section.light .light-ctr .light-grid .g-4 h3 {
+  margin-top: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+main section.do {
+  width: 100%;
+  position: relative;
+}
+main section.do .do-img-ctr {
+  position: absolute;
+  bottom: 0;
+  z-index: 0;
+  display: none;
+  width: 100%;
+}
+main section.do .do-img-ctr > span {
+  display: inline-block;
+  overflow: hidden;
+  width: initial;
+  height: initial;
+  max-width: 100%;
+  position: relative;
+}
+main section.do .do-img-ctr > span span {
+  display: inline-block;
+  max-width: 100%;
+  width: initial;
+  height: initial;
+}
+main section.do .do-img-ctr > span span .inv-don-img {
+  width: initial;
+  height: initial;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.do .do-img-ctr > span .half-sun-img {
+  min-width: 100%;
+  min-height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  margin: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+main section.do .do-text {
+  position: relative;
+  z-index: 10;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+}
+main section.do .do-text > img {
+  width: 6rem;
+  height: 6rem;
+}
+main section.do .do-text span {
+  display: block;
+  color: #0e0f10;
+  font-size: 1.875rem;
+  font-family: clash grotask;
+}
+main section.do .do-text .bottom-explore-btn {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50rem;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  color: white;
+  background-color: #09090a;
+}
+main section.do .do-text .bottom-explore-btn i {
+  font-weight: 500;
+}
+main footer {
+  margin: 0 auto;
+  padding: 3rem 1rem 5rem 1rem;
+  width: 100%;
+  max-width: 1300px;
+}
+main footer .logo-sml-ctr {
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+main footer .logo-sml-ctr svg {
+  width: 7rem;
+  padding: 0;
+  margin: 0;
+}
+main footer .logo-sml-ctr .social-media-links-ctr {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: 1.7rem;
+  color: #7b7d82;
+}
+main footer .footer-grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: "fg1" "fg2" "fg3";
+  gap: 2.5rem;
+}
+main footer .footer-grid .f-g-1 {
+  grid-area: "fg1";
+}
+main footer .footer-grid .f-g-1 h3 {
+  color: #515357;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+main footer .footer-grid .f-g-1 ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+main footer .footer-grid .f-g-1 ul li:nth-child(1) {
+  margin-top: 0.7rem;
+}
+main footer .footer-grid .f-g-1 ul li {
+  list-style-type: none;
+}
+main footer .footer-grid .f-g-1 ul li a {
+  text-decoration: none;
+  color: #7b7d82;
+}
+main footer .footer-grid .f-g-2 {
+  grid-area: "fg2";
+}
+main footer .footer-grid .f-g-2 h3 {
+  color: #515357;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+main footer .footer-grid .f-g-2 ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+main footer .footer-grid .f-g-2 ul li:nth-child(1) {
+  margin-top: 0.7rem;
+}
+main footer .footer-grid .f-g-2 ul li {
+  list-style-type: none;
+}
+main footer .footer-grid .f-g-2 ul li a {
+  text-decoration: none;
+  color: #7b7d82;
+}
+main footer .footer-grid .f-g-3 {
+  grid-area: "fg3";
+}
+main footer .footer-grid .f-g-3 h3 {
+  color: #515357;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+main footer .footer-grid .f-g-3 ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: flex-start;
+  justify-content: center;
+}
+main footer .footer-grid .f-g-3 ul li:nth-child(1) {
+  margin-top: 0.7rem;
+}
+main footer .footer-grid .f-g-3 ul li {
+  list-style-type: none;
+}
+main footer .footer-grid .f-g-3 ul li a {
+  text-decoration: none;
+  color: #7b7d82;
+}
+main footer .copy-right-ctr {
+  margin-top: 2.5rem;
+  padding-top: 1.6rem;
+  display: flex;
+  flex-direction: row;
+  gap: 0rem;
+  align-items: flex-end;
+  justify-content: flex-start;
+  border-top: 1px solid #7b7d82;
+}
+main footer .copy-right-ctr p {
+  color: #7b7d82;
+}
+
+.fill-contrast-high {
+  fill: #9ea0a5;
+  width: 95%;
+  height: 95%;
+  padding: 0.375rem 0.5rem;
+}
+
+@media (min-width: 640px) {
+  main section.hero .hero-text-ctr .hero-text {
+    padding: 8rem 4rem initial 4rem;
+  }
+  main section.hero .hero-text-ctr .hero-text h1 {
+    font-size: 3rem;
+  }
+  main section.light {
+    padding: initial 1.5rem initial 1, 5rem;
+  }
+  main section.do .do-text {
+    padding: initial 1.5rem;
+  }
+  main footer {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+  }
+}
+@media (min-width: 768px) {
+  main nav {
+    padding: 1.5rem;
+  }
+  main nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+  main nav .discord-explore-ctr .nav-explore-btn {
+    color: black;
+    padding: 0.5rem 1rem;
+    background-color: white;
+    transition: all 0.4s ease;
+    border-radius: 0.4rem;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+  }
+  main nav .discord-explore-ctr .nav-explore-btn:hover {
+    background-color: rgb(224.4, 224.4, 224.4);
+  }
+  main section.hero .hero-react-planet-ctr {
+    display: block;
+    position: absolute;
+    top: -12rem;
+  }
+  main section.hero .hero-react-planet-ctr > span {
+    max-width: 100%;
+    overflow: hidden;
+    width: initial;
+    height: initial;
+    position: relative;
+    display: inline-block;
+  }
+  main section.hero .hero-react-planet-ctr > span > span {
+    width: initial;
+    height: initial;
+    max-width: 100%;
+  }
+  main section.hero .hero-react-planet-ctr > span > span .inv-1-hero {
+    max-width: 100%;
+    width: initial;
+    height: initial;
+  }
+  main section.hero .hero-react-planet-ctr > span .hero-react-planet {
+    width: 0;
+    height: 0;
+    min-width: 100%;
+    min-height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    margin: auto;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center top;
+       object-position: center top;
+  }
+  main section.hero .hero-text-ctr {
+    padding: 6rem initial;
+  }
+  main section.hero .hero-text-ctr .hero-text {
+    padding: initial 4rem;
+  }
+  main section.web-3 .web-3-text p {
+    font-size: 1.5rem;
+  }
+  main section.feature {
+    padding: initial 1.5rem;
+  }
+  main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text h3 {
+    font-size: 3.75rem;
+  }
+  main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text p {
+    font-size: 1.5rem;
+  }
+  main section.feature .feature-ctr-2 {
+    margin-top: 4rem;
+  }
+  main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text h3 {
+    font-size: 3.75rem;
+  }
+  main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text p {
+    font-size: 1.5rem;
+  }
+  main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text h3 {
+    font-size: 3.75rem;
+  }
+  main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text p {
+    font-size: 1.5rem;
+  }
+  main section.light .light-ctr h2 {
+    font-size: 3.75rem;
+  }
+  main section.light .light-ctr .light-grid {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 0.5fr);
+    grid-template-areas: "g1 g2 g3" "g1 g2 g4";
+  }
+  main section.light .light-ctr .light-grid .g-1 {
+    height: 100%;
+  }
+  main section.light .light-ctr .light-grid .g-2 {
+    height: 100%;
+  }
+  main section.light .light-ctr .light-grid .g-3 {
+    height: 100%;
+  }
+  main section.light .light-ctr .light-grid .g-4 {
+    height: 100%;
+  }
+  main section.do .do-img-ctr {
+    display: block;
+  }
+  main footer .footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 1024px) {
+  main section.hero {
+    padding-top: 0;
+  }
+  main section.hero .hero-text-ctr {
+    padding: 8rem 2rem;
+  }
+  main section.hero .hero-text-ctr .hero-text .hero-logo {
+    width: 8rem;
+    height: 8rem;
+  }
+  main section.hero .hero-text-ctr .hero-text h1 {
+    font-size: 4.5rem;
+  }
+  main section.feature {
+    padding: 6rem 2rem;
+  }
+  main section.feature .feature-ctr-1 .feature-1-img-ctr-1 {
+    display: block;
+  }
+  main section.feature .feature-ctr-1 .feature-1-img-text-ctr {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+  }
+  main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-1-text,
+  main section.feature .feature-ctr-1 .feature-1-img-text-ctr .feature-planet-img-1 {
+    width: 50%;
+  }
+  main section.feature .feature-ctr-2 {
+    margin-top: 6rem;
+  }
+  main section.feature .feature-ctr-2 .feature-2-profile {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+  }
+  main section.feature .feature-ctr-2 .feature-2-profile .feature-2-profile-text, main section.feature .feature-ctr-2 .feature-2-profile img {
+    width: 50%;
+  }
+  main section.feature .feature-ctr-2 .feature-2-social {
+    margin-top: 6rem;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+  }
+  main section.feature .feature-ctr-2 .feature-2-social .feature-2-social-text, main section.feature .feature-ctr-2 .feature-2-social img {
+    width: 50%;
+  }
+  main section.light {
+    padding: 6rem 2rem 7rem 2rem;
+  }
+  main section.light .light-ctr .light-grid {
+    gap: 2rem;
+  }
+  main section.light .light-ctr .light-grid .g-1 {
+    padding: 2rem;
+  }
+  main section.light .light-ctr .light-grid .g-1 h3 {
+    font-size: 1.875rem;
+  }
+  main section.light .light-ctr .light-grid .g-2 {
+    padding: 2rem;
+  }
+  main section.light .light-ctr .light-grid .g-2 h3 {
+    font-size: 1.875rem;
+  }
+  main section.light .light-ctr .light-grid .g-3 {
+    padding: 2rem;
+  }
+  main section.light .light-ctr .light-grid .g-3 h3 {
+    font-size: 1.875rem;
+  }
+  main section.light .light-ctr .light-grid .g-4 {
+    padding: 2rem;
+  }
+  main section.light .light-ctr .light-grid .g-4 h3 {
+    font-size: 1.875rem;
+  }
+  main section.do .do-text > img {
+    width: 8rem;
+    height: 8rem;
+  }
+  main footer {
+    padding: 4rem 2rem;
+  }
+}
+@media (min-width: 1280px) {
+  main nav {
+    padding: 1.5rem clamp(1.5rem, 5.56vw, 14rem);
+  }
+  main nav .discord-explore-ctr {
+    display: flex;
+    flex-direction: row;
+    gap: 0.8rem;
+    align-items: center;
+    justify-content: center;
+  }
+  main nav .discord-explore-ctr .discord-btn {
+    color: white;
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    transition: all 0.4s ease;
+  }
+  main nav .discord-explore-ctr .discord-btn:hover {
+    background-color: #7b7d82;
+    border-radius: 0.4rem;
+  }
+  main section.hero .hero-planets-ctr {
+    bottom: 8rem;
+  }
+  main section.hero .hero-text-ctr {
+    padding-top: 20rem;
+    padding-bottom: 16rem;
+  }
+  main section.hero .hero-text-ctr .hero-text p {
+    font-size: 1.875rem;
+  }
+  main section.web-3 .web-3-text h2 {
+    font-size: 4.5rem;
+  }
+  main section.do .do-text {
+    padding: 8rem 2rem;
+  }
+  main section.do .do-text span {
+    font-size: 3.75rem;
+  }
+}
+@media (min-width: 1536px) {
+  main section.hero .hero-react-planet-ctr {
+    top: -24rem;
+  }
+  main section.hero .hero-planets-ctr {
+    top: 10rem;
+  }
+}/*# sourceMappingURL=style.css.map */
